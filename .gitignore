@@ -1,0 +1,16 @@
+# Python environment
+.venv/
+ser_env/
+__pycache__/
+*.py[cod]
+
+# Datasets and extracted features (Too large for GitHub)
+data/
+*.npy
+
+# Saved Models (Can be rebuilt by running train.py)
+models/*.keras
+
+# IDE settings
+.vscode/
+.idea/
